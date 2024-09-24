@@ -1,3 +1,4 @@
+import utils.session
 from matplotlib.path import Path
 import re
 import os
